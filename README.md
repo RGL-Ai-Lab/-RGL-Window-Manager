@@ -31,7 +31,7 @@ Download the app ZIP above, extract it, and move the application to ~/Applicatio
 
 If you downloaded the source archive, extract it and open Terminal in its folder; skip the clone step.
 
-    git clone https://github.com/tyrielmm-bot/-RGL-Window-Manager.git
+    git clone https://github.com/RGL-Ai-Lab/-RGL-Window-Manager.git
     cd ./-RGL-Window-Manager
     # No external runtime dependency
     ./build.sh
