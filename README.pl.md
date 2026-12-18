@@ -24,7 +24,7 @@ Pobierz powyższy ZIP, rozpakuj i przenieś aplikację do ~/Applications. Wydani
 
 Po pobraniu archiwum źródłowego rozpakuj je i przejdź w Terminalu do katalogu projektu. Pomiń wtedy klonowanie.
 
-    git clone https://github.com/tyrielmm-bot/-RGL-Window-Manager.git
+    git clone https://github.com/RGL-Ai-Lab/-RGL-Window-Manager.git
     cd ./-RGL-Window-Manager
     # Brak dodatkowych zależności
     ./build.sh
